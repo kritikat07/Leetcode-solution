@@ -1,24 +1,27 @@
 class Solution {
     public int myAtoi(String s) {
-        int index=0,sign=1,total=0;
-        if(s.length()==0) return 0;
-        while( index<s.length() && s.charAt(index)==' '){
-            index++;
+        int i = 0;
+        int n = s.length();
+        while (i < n && s.charAt(i) == ' ') {
+            i++;
         }
-        if(index< s.length()&& (s.charAt(index)=='+'|| s.charAt(index)=='-')){
-        sign=s.charAt(index)=='+'? 1:-1;
-        index++;
+        int sign = 1;
+        if (i < n && (s.charAt(i) == '+' || s.charAt(i) == '-')) {
+            sign = (s.charAt(i) == '-') ? -1 : 1;
+            i++;
+        }
+        long result = 0;
+        while (i < n && Character.isDigit(s.charAt(i))) {
+            result = result * 10 + (s.charAt(i) - '0');
+
+            if (sign == 1 && result > Integer.MAX_VALUE) {
+                return Integer.MAX_VALUE;
+            }
+            if (sign == -1 && -result < Integer.MIN_VALUE) {
+                return Integer.MIN_VALUE;
+            }
+            i++;
+        }
+        return (int) (sign * result);
     }
-    while(index<s.length()){
-        int digit=s.charAt(index)-'0';
-        if(digit<0||digit>9) break;
-    
-     if(Integer.MAX_VALUE/10 < total || Integer.MAX_VALUE/10 == total && Integer.MAX_VALUE %10 < digit){
-            return sign == 1 ? Integer.MAX_VALUE : Integer.MIN_VALUE;}
-    total=10*total+digit;
-    index++;
-    }
-    return total*sign;
-}
-   
 }
