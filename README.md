@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/kritikat07/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/kritikat07/Leetcode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/kritikat07/Leetcode-solution/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/kritikat07/Leetcode-solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kritikat07/Leetcode-solution/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kritikat07/Leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0085-maximal-rectangle](https://github.com/kritikat07/Leetcode-solution/tree/master/0085-maximal-rectangle) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/kritikat07/Leetcode-solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/kritikat07/Leetcode-solution/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/kritikat07/Leetcode-solution/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/kritikat07/Leetcode-solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kritikat07/Leetcode-solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/kritikat07/Leetcode-solution/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/kritikat07/Leetcode-solution/tree/master/0494-target-sum) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/kritikat07/Leetcode-solution/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/kritikat07/Leetcode-solution/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kritikat07/Leetcode-solution/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/kritikat07/Leetcode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/kritikat07/Leetcode-solution/tree/master/0268-missing-number) |
